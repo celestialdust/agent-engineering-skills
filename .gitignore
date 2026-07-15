@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Private pipeline records — owner-only working artifacts (PRD, gap report, session state,
+# eval runs, pipeline state). The published plugin is the standalone skills ecosystem:
+# manifest, README, LICENSE, provenance map, and skills/.
+docs/
+evals/
+STATE.md
+CONTEXT.md

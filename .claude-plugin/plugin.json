@@ -1,0 +1,12 @@
+{
+  "name": "agent-engineering-skills",
+  "version": "0.1.0",
+  "description": "Decision-shaped skills for end-to-end AI agent engineering — architecture selection, context engineering, evals, observability, safety, autonomy staging, and deployment ownership. Each skill encodes one build decision as a self-contained procedure with tradeoffs, distilled from production-team and frontier-lab sources.",
+  "author": {
+    "name": "Joey"
+  },
+  "homepage": "https://github.com/celestialdust/agent-engineering-skills",
+  "repository": "https://github.com/celestialdust/agent-engineering-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
