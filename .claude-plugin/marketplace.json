@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "agent-engineering-skills",
+  "description": "Decision-shaped skills for end-to-end AI agent engineering — each skill encodes one build decision as a self-contained procedure with tradeoffs.",
+  "owner": {
+    "name": "Joey",
+    "url": "https://github.com/celestialdust"
+  },
+  "plugins": [
+    {
+      "name": "agent-engineering-skills",
+      "source": {
+        "source": "github",
+        "repo": "celestialdust/agent-engineering-skills"
+      },
+      "description": "41 decision-shaped skills covering architecture selection, context engineering, evals, observability, safety, autonomy staging, and deployment ownership — every skill eval-gated before release.",
+      "homepage": "https://github.com/celestialdust/agent-engineering-skills",
+      "license": "MIT",
+      "keywords": ["skills", "agents", "agent-engineering", "evals", "context-engineering", "observability", "guardrails", "autonomy", "mcp", "production"]
+    }
+  ]
+}
